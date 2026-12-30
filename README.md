@@ -12,3 +12,5 @@ Once the datasets are released, please cite this repository using the permanent 
 License
 
 To be announced upon dataset release.
+
+v.1.0.2
