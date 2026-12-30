@@ -17,6 +17,9 @@ Changelog and Release Notes
 
 v1.0.3 Added Permanent Concept DOI to this record: https://doi.org/10.5281/zenodo.25776805
 Note: Each successful release has its own individual DOI, but the concept DOI directs to the latest release for the repository https://github.com/dougsmith1977/dabook
-v1.0.2 Successful update at Zenodo.  
+
+v1.0.2 Successful update at Zenodo. 
+
 v1.0.1 Testing push to Zenodo for concept DOI; unknown failure to appear there
+
 v1.0.0 This release establishes the repository ahead of the 2027 dataset publication.
